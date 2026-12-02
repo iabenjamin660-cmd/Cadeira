@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kan Japanese Cuisine, culinária japonesa em Curitiba</title>
+<meta name="description" content="Kan Japanese Cuisine: culinária japonesa contemporânea no Água Verde, em Curitiba. Rodízio, sushi, sashimi, carpaccios e adega.">
+<meta name="page-type" content="place">
+<meta name="page-kind" content="place">
+<meta name="site-kind" content="other">
+<meta property="og:title" content="Kan Japanese Cuisine, Curitiba">
+<meta property="og:image" content="img/og.jpg">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/home1.webp">
+<style>
+:root{
+  --bg:#0a0808; --bg2:#120e0d; --ink:#f3ede4; --muted:#a79d90; --line:rgba(243,237,228,.16);
+  --red:#c8202c; --gold:#c4a468; --wa:#1fa855;
+  --pad:clamp(20px,5vw,80px); --max:1320px;
+  --serif:"Cormorant Garamond","Cormorant",Georgia,"Times New Roman",serif;
+  --sans:"Inter","Helvetica Neue",Arial,system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spacing:-.01em;line-height:1}
+h2{font-size:clamp(40px,5.4vw,84px)}
+p{color:var(--muted);font-size:clamp(16px,1.15vw,18px);max-width:48ch}
+em{font-style:italic;color:var(--gold)}
+.tag{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-bottom:26px;display:flex;align-items:center;gap:16px}
+.tag::before{content:"";width:40px;height:1px;background:var(--gold)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:54px;padding:0 32px;border:1px solid var(--ink);color:var(--ink);text-decoration:none;font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:500;background:transparent;transition:background .25s,color .25s,transform .2s,border-color .25s}
+.btn:hover{background:var(--ink);color:var(--bg);transform:translateY(-2px)}
+.btn:active{transform:none}
+.btn.solid{background:var(--red);border-color:var(--red);color:#fff}
+.btn.solid:hover{background:#e02a37;border-color:#e02a37;color:#fff}
+.btn::after{content:"\2192";transition:transform .25s}
+.btn:hover::after{transform:translateX(5px)}
+.btn:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+
+/* menu */
+header.nav{position:fixed;inset:0 0 auto 0;z-index:30;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+header.nav.solid{background:rgba(10,8,8,.88);backdrop-filter:blur(14px);border-color:var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:80px}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none}
+.brand img{width:44px;height:44px;border-radius:50%}
+.brand b{font-family:var(--serif);font-size:26px;font-weight:500;letter-spacing:.14em}
+.nav nav{display:flex;gap:38px}
+.nav nav a{font-size:12px;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;position:relative;padding:6px 0}
+.nav nav a::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:100%;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .3s}
+.nav nav a:hover::after{transform:scaleX(1)}
+.nav .btn{min-height:42px;padding:0 22px;font-size:11px}
+
+/* abertura */
+.hero{min-height:100svh;display:grid;grid-template-columns:1.05fr 1fr;align-items:stretch;position:relative}
+.hero .txt{display:flex;flex-direction:column;justify-content:center;padding:130px var(--pad) 80px max(var(--pad),calc((100vw - var(--max))/2 + var(--pad)))}
+.hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(88px,15vw,240px);line-height:.82;letter-spacing:.04em;margin-bottom:34px}
+.hero h1 span{display:block;font-size:clamp(15px,1.4vw,21px);letter-spacing:.42em;text-transform:uppercase;font-family:var(--sans);font-weight:400;color:var(--gold);margin-top:22px;padding-left:6px}
+.hero .lead{font-family:var(--serif);font-size:clamp(24px,2.5vw,38px);line-height:1.2;color:var(--ink);max-width:22ch;margin-bottom:40px}
+.hero .actions{display:flex;gap:14px;flex-wrap:wrap}
+.hero .pic{position:relative;overflow:hidden;min-height:60svh}
+.hero .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:47% 60%;transform:scale(1.02);animation:drift 22s ease-in-out infinite alternate}
+.hero .pic::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,var(--bg) 0%,rgba(10,8,8,0) 38%),linear-gradient(0deg,rgba(10,8,8,.55),rgba(10,8,8,0) 40%),linear-gradient(180deg,rgba(10,8,8,.7),rgba(10,8,8,0) 22%)}
+.scroll{position:absolute;left:var(--pad);bottom:28px;z-index:2;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:14px}
+.scroll i{width:1px;height:46px;background:linear-gradient(var(--gold),transparent);animation:line 2.2s ease-in-out infinite;transform-origin:top}
+
+/* faixa */
+.strip{border-block:1px solid var(--line);overflow:hidden;white-space:nowrap;display:flex;padding:22px 0;background:var(--bg2)}
+.strip .track{flex:none;display:flex;animation:slide 46s linear infinite}
+.strip span{font-family:var(--serif);font-style:italic;font-size:clamp(24px,3vw,44px);color:var(--ink);display:inline-flex;align-items:center;gap:56px;padding-right:56px}
+.strip span::after{content:"";width:7px;height:7px;background:var(--red);transform:rotate(45deg)}
+
+/* frase */
+.quote{padding:clamp(100px,16vw,220px) 0}
+.quote .wrap{display:grid;grid-template-columns:1fr 2fr;gap:clamp(24px,5vw,90px);align-items:start}
+.quote blockquote{font-family:var(--serif);font-size:clamp(34px,4.6vw,72px);line-height:1.08;color:var(--ink)}
+.quote blockquote em{display:inline}
+
+/* cena de rolagem */
+.scene{height:420svh;background:var(--bg)}
+.scene .pin{position:sticky;top:0;height:100svh;overflow:hidden;display:flex;flex-direction:column;justify-content:center;gap:34px}
+.scene .head{display:flex;justify-content:space-between;align-items:end;gap:30px}
+.scene .frame{position:relative;width:100%;aspect-ratio:1920/680;max-height:56svh;background:#000;overflow:hidden}
+.scene .frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.12);will-change:transform,opacity}
+.scene .frame img.on{opacity:1}
+.scene .names{display:flex;gap:clamp(18px,4vw,60px);flex-wrap:wrap}
+.scene .names button{all:unset;cursor:pointer;font-family:var(--serif);font-size:clamp(24px,3vw,44px);color:#5c554d;transition:color .4s;display:flex;align-items:baseline;gap:12px}
+.scene .names button small{font-family:var(--sans);font-size:11px;letter-spacing:.2em;color:var(--gold);opacity:0;transition:opacity .4s}
+.scene .names button.on{color:var(--ink)}
+.scene .names button.on small{opacity:1}
+.scene .bar{height:1px;background:var(--line);position:relative}
+.scene .bar i{position:absolute;left:0;top:0;height:1px;width:100%;background:var(--gold);transform:scaleX(0);transform-origin:left}
+
+/* cardápio */
+.menu{padding:clamp(90px,12vw,170px) 0;background:var(--bg2)}
+.menu .top{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,80px);align-items:end;margin-bottom:70px}
+.menu .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,3vw,56px)}
+.menu .col{border-top:1px solid var(--line);padding-top:26px;transition:border-color .3s}
+.menu .col:hover{border-color:var(--gold)}
+.menu h3{font-size:clamp(28px,2.4vw,38px);margin-bottom:18px}
+.menu ul{list-style:none;display:grid;gap:9px}
+.menu li{color:var(--muted);font-size:16px;transition:color .2s,padding-left .25s}
+.menu li:hover{color:var(--ink);padding-left:8px}
+.menu .photos{display:grid;grid-template-columns:1.3fr 1fr;gap:clamp(14px,2vw,28px);margin-top:80px}
+.menu .photos div{overflow:hidden;aspect-ratio:3/2}
+.menu .photos div:last-child{margin-top:60px}
+.menu .photos img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.menu .photos div:hover img{transform:scale(1.04)}
+
+/* rodízio */
+.rod{padding:clamp(90px,12vw,170px) 0;text-align:center;background:radial-gradient(800px 500px at 50% 0%,#2a0d10 0%,var(--bg) 70%)}
+.rod h2{margin-bottom:22px}
+.rod p{margin:0 auto 60px}
+.rod ul{list-style:none;max-width:860px;margin:0 auto 54px;border-top:1px solid var(--line)}
+.rod li{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:26px 0;border-bottom:1px solid var(--line);transition:background .3s,padding .3s}
+.rod li:hover{background:rgba(196,164,104,.07);padding-inline:18px}
+.rod li span{font-size:13px;letter-spacing:.2em;text-transform:uppercase;text-align:left;color:var(--ink)}
+.rod li span small{display:block;letter-spacing:.1em;text-transform:none;color:var(--muted);font-size:14px;margin-top:4px}
+.rod li b{font-family:var(--serif);font-weight:500;font-size:clamp(34px,4vw,56px);color:var(--gold)}
+.rod .note{font-size:14px;margin:30px auto 0}
+
+/* ambientes */
+.amb{padding:clamp(80px,10vw,140px) 0;border-block:1px solid var(--line)}
+.amb .wrap{display:grid;grid-template-columns:1fr 1.4fr;gap:clamp(24px,5vw,90px);align-items:center}
+.amb ul{list-style:none}
+.amb li{font-family:var(--serif);font-size:clamp(40px,5.6vw,92px);line-height:1.04;color:#4d463f;border-bottom:1px solid var(--line);padding:6px 0;transition:color .35s,padding-left .35s}
+.amb li:hover{color:var(--ink);padding-left:22px}
+.amb li:hover::before{content:"";display:inline-block;width:14px;height:14px;background:var(--red);transform:rotate(45deg);margin-right:20px;vertical-align:middle}
+
+/* visite */
+.visit{padding:clamp(90px,12vw,170px) 0 90px}
+.visit .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(30px,6vw,110px)}
+.visit h2{margin-bottom:34px}
+.visit dl{display:grid;gap:0;border-top:1px solid var(--line)}
+.visit dl div{padding:22px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:130px 1fr;gap:20px}
+.visit dt{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);padding-top:4px}
+.visit dd{font-size:18px;color:var(--ink)}
+.visit dd a{text-decoration:none;border-bottom:1px solid var(--line);transition:border-color .2s}
+.visit dd a:hover{border-color:var(--gold)}
+footer{padding:40px 0 50px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+footer .brand b{font-size:20px}
+footer .brand img{width:34px;height:34px}
+
+.wa-float{position:fixed;right:max(18px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));z-index:50;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 10px 28px -8px rgba(0,0,0,.7);transition:transform .2s}
+.wa-float:hover{transform:translateY(-3px) scale(1.05)}
+.wa-float svg{width:32px;height:32px;fill:#fff}
+.wa-float[hidden]{display:none}
+
+/* movimento */
+@keyframes drift{to{transform:scale(1.1) translateX(-1.5%)}}
+@keyframes slide{to{transform:translateX(-100%)}}
+@keyframes line{0%,100%{transform:scaleY(.25);opacity:.4}50%{transform:scaleY(1);opacity:1}}
+@keyframes rise{from{opacity:0;transform:translateY(46px)}to{opacity:1;transform:none}}
+@keyframes unveil{from{clip-path:inset(0 0 0 100%)}to{clip-path:inset(0)}}
+.hero .txt>*{animation:rise 1.2s cubic-bezier(.2,.7,.2,1) backwards}
+.hero .txt>:nth-child(2){animation-delay:.15s}
+.hero .txt>:nth-child(3){animation-delay:.3s}
+.hero .pic{animation:unveil 1.6s cubic-bezier(.7,0,.2,1) backwards}
+.js .rv{opacity:0;transform:translateY(38px);transition:opacity 1.1s cubic-bezier(.2,.7,.2,1),transform 1.1s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.js .rv.in{opacity:1;transform:none}
+
+@media(max-width:900px){
+  .nav nav{display:none}
+  .hero{grid-template-columns:1fr;min-height:auto}
+  .hero .pic{order:-1;min-height:46svh;height:46svh}
+  .hero .pic::before{background:linear-gradient(0deg,var(--bg) 0%,rgba(10,8,8,0) 50%)}
+  .hero .txt{padding:36px var(--pad) 90px}
+  .scroll{display:none}
+  .hero .btn{width:100%}
+  .quote .wrap,.menu .top,.amb .wrap,.visit .wrap{grid-template-columns:1fr}
+  .menu .cols{grid-template-columns:1fr}
+  .menu .photos{grid-template-columns:1fr}
+  .menu .photos div:last-child{margin-top:0}
+  .scene{height:360svh}
+  .scene .frame{aspect-ratio:4/3;max-height:42svh}
+  .scene .head p{display:none}
+  .visit dl div{grid-template-columns:1fr;gap:6px}
+  .rod li{flex-direction:column;align-items:flex-start;gap:6px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js .rv{opacity:1!important;transform:none!important}
+  .hero .pic img{transform:scale(1.05)}
+  .scene{height:auto}
+  .scene .pin{position:static;height:auto;padding:80px 0}
+  .scene .frame img{position:static;opacity:1;transform:none;margin-bottom:12px}
+  .scene .frame{aspect-ratio:auto;max-height:none;overflow:visible}
+  .scene .bar,.scene .names{display:none}
+}
+</style>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#topo" aria-label="Kan Japanese Cuisine"><img src="img/logo.png" alt="" width="44" height="44"><b>KAN</b></a>
+    <nav aria-label="Principal">
+      <a href="#sabores">Sabores</a>
+      <a href="#cardapio">Cardápio</a>
+      <a href="#rodizio">Rodízio</a>
+      <a href="#visite">Visite</a>
+    </nav>
+    <a class="btn js-wa" href="#visite">Reservar</a>
+  </div>
+</header>
+
+<main id="topo">
+
+<section class="hero" aria-labelledby="h-hero">
+  <div class="txt">
+    <h1 id="h-hero">KAN<span>Japanese Cuisine</span></h1>
+    <p class="lead">O melhor da culinária japonesa contemporânea.</p>
+    <div class="actions">
+      <a class="btn solid js-wa" href="#visite">Reservar mesa</a>
+      <a class="btn" href="#rodizio">Ver o rodízio</a>
+    </div>
+  </div>
+  <div class="pic">
+    <img src="img/home1.webp" alt="Prato de sashimi de salmão com ovas pretas sobre a esteira do Kaiten" width="1920" height="680" fetchpriority="high">
+  </div>
+  <div class="scroll" aria-hidden="true"><i></i>Role</div>
+</section>
+
+<div class="strip" aria-hidden="true">
+  <div class="track"><span>Sushi</span><span>Sashimi</span><span>Carpaccios</span><span>Cevice</span><span>Teppan</span><span>Robata</span><span>Sakes</span><span>Vinhos</span></div>
+  <div class="track"><span>Sushi</span><span>Sashimi</span><span>Carpaccios</span><span>Cevice</span><span>Teppan</span><span>Robata</span><span>Sakes</span><span>Vinhos</span></div>
+</div>
+
+<section class="quote" aria-label="Sobre o Kan">
+  <div class="wrap">
+    <p class="tag rv">Água Verde, Curitiba</p>
+    <blockquote class="rv"><em>Gastronomia tradicional</em> com inovações repletas de criatividade e sabor.</blockquote>
+  </div>
+</section>
+
+<section class="scene" id="sabores" aria-label="Sabores da casa">
+  <div class="pin">
+    <div class="wrap" style="width:100%">
+      <div class="head">
+        <p class="tag" style="margin:0">Sabores da casa</p>
+        <p class="tag" style="margin:0" id="count">01 / 03</p>
+      </div>
+    </div>
+    <div class="frame" id="frame">
+      <img src="img/home2.webp" alt="Adega do Kan com paredes de garrafas de vinho" class="on" loading="eager">
+      <img src="img/home3.webp" alt="Tentáculo de polvo e fatias de atum" loading="lazy">
+      <img src="img/home4.webp" alt="Cevice em taça de vidro com tomate e salsinha" loading="lazy">
+    </div>
+    <div class="wrap" style="width:100%">
+      <div class="names" id="names">
+        <button class="on" type="button"><small>01</small>Adega</button>
+        <button type="button"><small>02</small>Atum e polvo</button>
+        <button type="button"><small>03</small>Cevice</button>
+      </div>
+      <div class="bar" style="margin-top:26px"><i id="bar"></i></div>
+    </div>
+  </div>
+</section>
+
+<section class="menu" id="cardapio" aria-labelledby="h-menu">
+  <div class="wrap">
+    <div class="top">
+      <h2 id="h-menu" class="rv">O <em>cardápio</em></h2>
+      <p class="rv">Do sushi e sashimi à cozinha tradicional e moderna. Cardápio sujeito a alterações.</p>
+    </div>
+    <div class="cols">
+      <div class="col rv"><h3>Entradas</h3><ul><li>Cevice Kan</li><li>Carpaccio de atum</li><li>Carpaccio de peixe branco</li><li>Salmão Passionfruit</li><li>Salmão Trufado</li><li>Tako (polvo)</li><li>Edamame</li></ul></div>
+      <div class="col rv" style="--d:.12s"><h3>Sushi e sashimi</h3><ul><li>Sushi</li><li>Sashimi</li><li>Combinados tradicionais</li><li>Combinados contemporâneos</li><li>Maguro Steak</li><li>Enrolado de salmão com rúcula</li></ul></div>
+      <div class="col rv" style="--d:.24s"><h3>Cozinha</h3><ul><li>Guioza de carne e de pato</li><li>Ebi Furai</li><li>Lula na chapa</li><li>Shimeji e shitake na chapa</li><li>Harumaki de carne</li><li>Missoshiru</li><li>Sobremesas</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="rod" id="rodizio" aria-labelledby="h-rod">
+  <div class="wrap">
+    <p class="tag rv" style="justify-content:center">Rodízio Kan</p>
+    <h2 id="h-rod" class="rv">À vontade, <em>do começo ao fim.</em></h2>
+    <p class="rv">Pratos frios e quentes à vontade: cevice, carpaccios, sashimis, sushis, teppan, robatas, yakisobas, guioza e mais.</p>
+    <ul>
+      <li class="rv"><span>Almoço<small>Sábado</small></span><b>R$ 175</b></li>
+      <li class="rv" style="--d:.1s"><span>Jantar<small>Segunda a quinta</small></span><b>R$ 160</b></li>
+      <li class="rv" style="--d:.2s"><span>Jantar<small>Sexta e sábado</small></span><b>R$ 175</b></li>
+      <li class="rv" style="--d:.3s"><span>Vésperas de feriados</span><b>R$ 175</b></li>
+    </ul>
+    <a class="btn solid js-wa rv" href="#visite">Reservar mesa</a>
+    <p class="note rv">Valores conforme o site atual do restaurante. Confirme antes de ir.</p>
+  </div>
+</section>
+
+<section class="amb" aria-label="Ambientes">
+  <div class="wrap">
+    <div class="rv"><p class="tag">Ambientes</p><p>Escolha onde ficar: do balcão com esteira às salas reservadas.</p></div>
+    <ul>
+      <li class="rv">Kaiten</li><li class="rv" style="--d:.08s">Lounge</li><li class="rv" style="--d:.16s">Deck</li><li class="rv" style="--d:.24s">Salas privativas</li><li class="rv" style="--d:.32s">Tatame</li>
+    </ul>
+  </div>
+</section>
+
+<section class="visit" id="visite" aria-labelledby="h-visit">
+  <div class="wrap">
+    <div>
+      <p class="tag rv">Visite</p>
+      <h2 id="h-visit" class="rv">Reserve <em>sua mesa.</em></h2>
+      <p class="rv" style="margin-bottom:40px">Fale com a gente pelo WhatsApp para reservar e tirar dúvidas.</p>
+      <a class="btn solid js-wa rv" href="#visite">Reservar pelo WhatsApp</a>
+    </div>
+    <dl class="rv">
+      <div><dt>Endereço</dt><dd>Av. Presidente Getúlio Vargas, 3121<br>Água Verde, Curitiba, PR</dd></div>
+      <div><dt>Telefone</dt><dd><a href="tel:+554130788000">(41) 3078-8000</a></dd></div>
+      <div><dt>WhatsApp</dt><dd><a class="js-wa" href="#visite">(41) 98773-3659</a></dd></div>
+      <div><dt>E-mail</dt><dd><a href="mailto:contatos@restaurantekan.com.br">contatos@restaurantekan.com.br</a></dd></div>
+      <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/restaurantekan/" target="_blank" rel="noopener noreferrer">@restaurantekan</a></dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><a class="brand" href="#topo"><img src="img/logo.png" alt="" width="34" height="34"><b>KAN</b></a><span>Kan Japanese Cuisine · Curitiba, PR</span></div></footer>
+
+<a class="wa-float js-wa" href="#visite" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C8.8 3 3 8.8 3 16c0 2.3.6 4.5 1.7 6.4L3 29l6.8-1.8A13 13 0 0 0 16 29c7.2 0 13-5.8 13-13S23.2 3 16 3zm0 23.700c-2 0-3.900-.6-5.600-1.600l-.4-.2-4 1 1.100-3.900-.3-.4A10.700 10.700 0 1 1 16 26.700zm5.900-8c-.3-.2-1.900-1-2.200-1s-.5-.2-.7.200-.8 1-1 1.200-.4.200-.7.100c-.3-.2-1.400-.5-2.600-1.600-1-.9-1.600-1.900-1.800-2.200s0-.5.100-.6l.5-.6.300-.5c.1-.2 0-.4 0-.5l-1-2.300c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.100-.9.400-.3.400-1.200 1.200-1.200 2.800s1.200 3.200 1.400 3.400 2.400 3.700 5.800 5.100c.8.400 1.500.6 1.900.7.8.3 1.500.2 2.100.1.600-.1 1.900-.8 2.100-1.500.3-.8.300-1.400.2-1.500s-.3-.2-.6-.4z"/></svg>
+</a>
+
+<script>
+(function(){
+  /* WhatsApp: número em site.json (o mesmo que aparece no site atual do restaurante) */
+  fetch('site.json').then(function(r){return r.json()}).then(function(c){
+    var w=(c&&c.whatsapp)||{},els=document.querySelectorAll('.js-wa'),num=String(w.number||'').replace(/\D/g,'');
+    if(w.enabled===false){[].forEach.call(els,function(e){e.hidden=true});return}
+    if(num){var msg=encodeURIComponent('Olá! Gostaria de reservar uma mesa no Kan.');
+      [].forEach.call(els,function(e){e.href='https://wa.me/'+num+'?text='+msg;e.target='_blank';e.rel='noopener noreferrer'})}
+  }).catch(function(){});
+
+  var nav=document.getElementById('nav');
+  function ns(){nav.classList.toggle('solid',scrollY>40)}addEventListener('scroll',ns,{passive:true});ns();
+
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!reduce&&'IntersectionObserver' in window){
+    [].forEach.call(document.querySelectorAll('.rv'),function(e){});
+    var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12,rootMargin:'0px 0px -5% 0px'});
+    [].forEach.call(document.querySelectorAll('.rv'),function(e){io.observe(e)});
+  } else { [].forEach.call(document.querySelectorAll('.rv'),function(e){e.classList.add('in')}); }
+
+  /* cena de rolagem: troca de pratos */
+  var scene=document.getElementById('sabores'),imgs=[].slice.call(document.querySelectorAll('#frame img')),
+      btns=[].slice.call(document.querySelectorAll('#names button')),bar=document.getElementById('bar'),cnt=document.getElementById('count');
+  function frame(){
+    if(reduce)return;
+    var r=scene.getBoundingClientRect(),tot=scene.offsetHeight-innerHeight,p=Math.min(1,Math.max(0,-r.top/tot));
+    var n=imgs.length,f=p*n,i=Math.min(n-1,Math.floor(f)),local=f-i;
+    imgs.forEach(function(im,k){
+      var on=k===i,o=on?1:0;
+      if(on&&i>0&&local<.12)o=local/.12;
+      im.style.opacity=o;im.style.zIndex=on?2:(k<i?1:0);
+      var s=on?1.12-local*.12:(k<i?1:1.12);im.style.transform='scale('+s+')';
+      im.classList.toggle('on',on);
+    });
+    btns.forEach(function(b,k){b.classList.toggle('on',k===i)});
+    cnt.textContent='0'+(i+1)+' / 0'+n;
+    bar.style.transform='scaleX('+p+')';
+  }
+  btns.forEach(function(b,k){b.addEventListener('click',function(){
+    var tot=scene.offsetHeight-innerHeight,top=scene.getBoundingClientRect().top+scrollY;
+    scrollTo({top:top+tot*(k+.5)/imgs.length,behavior:'smooth'})})});
+  addEventListener('scroll',function(){requestAnimationFrame(frame)},{passive:true});addEventListener('resize',frame);frame();
+})();
+</script>
+</body>
+</html>
